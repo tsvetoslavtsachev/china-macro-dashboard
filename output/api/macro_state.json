@@ -1,20 +1,20 @@
 {
   "region": "CN",
-  "as_of_date": "2026-11-28",
-  "generated_at": "2026-11-28T15:06:07.293194+00:00Z",
+  "as_of_date": "2026-12-01",
+  "generated_at": "2026-12-01T14:35:25.757262+00:00Z",
   "executive_summary": {
-    "composite_score": 42.4,
+    "composite_score": 42.5,
     "regime_key": "deteriorating",
     "regime_label_bg": "ВЛОШАВАЩ СЕ",
     "lenses_backed": "6/6",
     "css_class": null,
-    "narrative": "Претеглен композитен macro score 42.4/100 → режим „ВЛОШАВАЩ СЕ“ (6/6 лещи). 6 лещи, 4 flagged аномалии, 3 cross-lens двойки.",
+    "narrative": "Претеглен композитен macro score 42.5/100 → режим „ВЛОШАВАЩ СЕ“ (6/6 лещи). 6 лещи, 4 flagged аномалии, 3 cross-lens двойки.",
     "supporting_signals": [],
     "primary_driver": null
   },
   "lenses": {
     "growth": {
-      "score": 31.8,
+      "score": 32.2,
       "direction": "contracting",
       "regime": "РЕЦЕСИЯ",
       "label_bg": "Растеж и активност",
@@ -27,8 +27,8 @@
         },
         {
           "label": "NBS Manufacturing PMI",
-          "value": 49.3,
-          "percentile": 17.4
+          "value": 49.4,
+          "percentile": 21.5
         },
         {
           "label": "NBS Non-Manufacturing PMI",
@@ -43,12 +43,14 @@
       ],
       "narrative": [
         "Продажби на дребно +0.4% YoY — слабо потребление, структурно под пред-COVID нивата.",
-        "NBS Manufacturing PMI 49.3 — под 50 (свиване).",
+        "NBS Manufacturing PMI 49.4 — под 50 (свиване).",
         "БВП растеж 4.5% — около официалния таргет ~5% (policy-pinned, почти не мърда)."
       ],
-      "health_z": -0.662,
-      "health_z_n": 9,
-      "health_z_excluded_stale": []
+      "health_z": -0.705,
+      "health_z_n": 8,
+      "health_z_excluded_stale": [
+        "CN_PMI_COMPOSITE_CAIXIN"
+      ]
     },
     "inflation": {
       "score": 46.6,
@@ -155,9 +157,9 @@
       "narrative": [
         "1Y LPR 3.00% — на/близо до исторически дъна; активен easing цикъл.",
         "M2 растеж 7.1% YoY — исторически слаб. Лихвите паднаха, но кредитът не се ускорява (слаба трансмисия).",
-        "Доходност на 10г ДЦК 1.60% — пазарната цена на дълга; ниска доходност при слаб кредит чете дефлационни очаквания."
+        "Доходност на 10г ДЦК 1.56% — пазарната цена на дълга; ниска доходност при слаб кредит чете дефлационни очаквания."
       ],
-      "health_z": 0.726,
+      "health_z": 0.768,
       "health_z_n": 8,
       "health_z_excluded_stale": [
         "CN_BIS_CREDIT_GDP",
@@ -258,7 +260,7 @@
       "is_new_extreme": true,
       "new_extreme_direction": "min",
       "stale": false,
-      "periods_behind": 0.23,
+      "periods_behind": 0.37,
       "narrative_hint": "Замества benchmark lending rate от 2019. Главен policy signal."
     },
     {
@@ -275,7 +277,7 @@
       "is_new_extreme": true,
       "new_extreme_direction": "max",
       "stale": false,
-      "periods_behind": 0.91,
+      "periods_behind": 0.92,
       "narrative_hint": "Рекорд 21.3% юни 2023. НБС спря публикуването за 6 месеца. Структурен проблем — образователна система произвежда повече дипломирани, отколкото пазарът може да абсорбира."
     },
     {
@@ -292,7 +294,7 @@
       "is_new_extreme": false,
       "new_extreme_direction": null,
       "stale": false,
-      "periods_behind": 0.64,
+      "periods_behind": 0.68,
       "narrative_hint": "Имплицитен дефлатор = номинален YoY − реален YoY (от НБС тримесечни данни). Отрицателен 12 поредни тримесечия (2Q2023–1Q2026) → debt-deflation. Ключов falsifier сигнал за recessionary режима."
     },
     {
@@ -309,7 +311,7 @@
       "is_new_extreme": true,
       "new_extreme_direction": "min",
       "stale": false,
-      "periods_behind": 1.9,
+      "periods_behind": 2.03,
       "narrative_hint": "НБС (чрез chinadata.live). ВНИМАНИЕ: това е темп от началото на годината (YTD), не месечен; през годината се изглажда и се нулира всеки януари/февруари. Дълбок и устойчив спад."
     }
   ],
@@ -335,7 +337,7 @@
       "interpretation": "Policy trap — PBoC разхлабва, но инфлацията пада/е в дефлация. Трансмисията е счупена (Japan-style): по-ниските лихви не вдигат цените при deleveraging.",
       "slot_a_label": "Монетарно разхлабване",
       "slot_b_label": "Инфлация",
-      "breadth_a": 0.667,
+      "breadth_a": 1.0,
       "breadth_b": 0.0
     },
     {
