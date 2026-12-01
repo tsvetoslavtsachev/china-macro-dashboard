@@ -54,6 +54,10 @@ jobs:
           python -m pytest tests -q -p no:cacheprovider --ignore=tests/test_full_fetch.py --ignore=tests/test_imf_fetch.py --ignore=tests/test_worldbank_fetch.py
 
       - name: Export API JSON
+        # ПРОЦЕСМ4: петте FRED серии през официалното API с ключ (fredgraph.csv
+        # изтича от GitHub). Без тайната sources/fred_csv.py остава на fredgraph.csv.
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: |
           if [ "${{ github.event.inputs.refresh }}" = "true" ] || [ "${{ github.event_name }}" = "schedule" ]; then
             python export_api.py --refresh --years 10

@@ -28,6 +28,10 @@ jobs:
       # tqdm \r → нов ред в Actions logs; akshare го ползва за heavy fetchers
       TQDM_DISABLE: '1'
       PYTHONUNBUFFERED: '1'
+      # ПРОЦЕСМ4: FRED API ключ за петте FRED серии (sources/fred_csv.py). На ниво
+      # job, защото и --briefing/--deep/--export-context дотеглят остарели серии.
+      # Без тайната адаптерът остава на публичния fredgraph.csv.
+      FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
 
     steps:
       - name: Checkout repo
