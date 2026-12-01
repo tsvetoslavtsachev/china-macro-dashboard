@@ -1,14 +1,14 @@
 {
   "region": "CN",
   "as_of_date": "2026-12-01",
-  "generated_at": "2026-12-01T14:35:25.757262+00:00Z",
+  "generated_at": "2026-12-01T18:34:38.702734+00:00Z",
   "executive_summary": {
-    "composite_score": 42.5,
+    "composite_score": 38.9,
     "regime_key": "deteriorating",
     "regime_label_bg": "ВЛОШАВАЩ СЕ",
     "lenses_backed": "6/6",
     "css_class": null,
-    "narrative": "Претеглен композитен macro score 42.5/100 → режим „ВЛОШАВАЩ СЕ“ (6/6 лещи). 6 лещи, 4 flagged аномалии, 3 cross-lens двойки.",
+    "narrative": "Претеглен композитен macro score 38.9/100 → режим „ВЛОШАВАЩ СЕ“ (6/6 лещи). 6 лещи, 4 flagged аномалии, 3 cross-lens двойки.",
     "supporting_signals": [],
     "primary_driver": null
   },
@@ -127,11 +127,11 @@
       "health_z_excluded_stale": []
     },
     "credit": {
-      "score": 48.3,
+      "score": 40.9,
       "direction": "mixed",
-      "regime": "НЕУТРАЛНА ПОЛИТИКА",
+      "regime": "УМЕРЕНО ЗАТЯГАНЕ",
       "label_bg": "Монетарна политика и кредит",
-      "indicators_count": 8,
+      "indicators_count": 10,
       "key_readings": [
         {
           "label": "1-годишен Loan Prime Rate (%)",
@@ -144,19 +144,21 @@
           "percentile": 0.0
         },
         {
+          "label": "Кредит към частния нефинансов сектор (% от БВП, BIS)",
+          "value": 204.1,
+          "percentile": 97.6
+        },
+        {
           "label": "M2 паричен агрегат (месечен YoY %)",
           "value": 7.1,
           "percentile": 6.6
-        },
-        {
-          "label": "Total Social Financing — поток (месечен)",
-          "value": 11500.0,
-          "percentile": 16.5
         }
       ],
       "narrative": [
         "1Y LPR 3.00% — на/близо до исторически дъна; активен easing цикъл.",
+        "Кредит към частния нефинансов сектор 204% от БВП (BIS) — debt overhang. Ограничава трансмисията на политиката.",
         "M2 растеж 7.1% YoY — исторически слаб. Лихвите паднаха, но кредитът не се ускорява (слаба трансмисия).",
+        "3-месечен междубанков процент 1.51% — цената на краткосрочната ликвидност.",
         "Доходност на 10г ДЦК 1.56% — пазарната цена на дълга; ниска доходност при слаб кредит чете дефлационни очаквания."
       ],
       "health_z": 0.768,
@@ -167,16 +169,21 @@
       ]
     },
     "property": {
-      "score": 17.5,
+      "score": 19.5,
       "direction": "contracting",
       "regime": "ИМОТНА КРИЗА",
       "label_bg": "Имоти и инвестиции",
-      "indicators_count": 4,
+      "indicators_count": 5,
       "key_readings": [
         {
           "label": "Цени на нови жилища — 70 града (YoY %)",
           "value": 0.05,
           "percentile": 14.9
+        },
+        {
+          "label": "Жилищни имотни цени (YoY %, BIS номинал)",
+          "value": -5.9002,
+          "percentile": 14.6
         },
         {
           "label": "Инвестиции в дълготрайни активи (месечен YoY %)",
@@ -187,30 +194,24 @@
           "label": "Инвестиции в имоти — YTD YoY %",
           "value": -21.6,
           "percentile": 0.0
-        },
-        {
-          "label": "Продажби на жилища (площ) — YTD YoY %",
-          "value": -14.7594,
-          "percentile": 31.4
         }
       ],
       "narrative": [
         "Цени на жилища (70 града, нови) +0.1% YoY — стабилизация след корекцията.",
         "⚠️ Инвестиции в дълготрайни активи -17.8% YoY (месечно) — рязко свиване на инвестиционния цикъл.",
+        "BIS жилищни цени -5.9% YoY — по-широкото покритие (вкл. вторичен пазар) още дълбоко отрицателно, въпреки стабилизацията на новия 70-градски пазар.",
         "Инвестиции в имоти -21.6% YoY (от началото на годината) — свиването на строителния цикъл продължава."
       ],
-      "health_z": -1.29,
-      "health_z_n": 4,
-      "health_z_excluded_stale": [
-        "CN_BIS_PROPERTY_YOY"
-      ]
+      "health_z": -1.315,
+      "health_z_n": 5,
+      "health_z_excluded_stale": []
     },
     "external": {
-      "score": 94.0,
+      "score": 68.5,
       "direction": "expanding",
-      "regime": "СИЛНА ВЪНШНА ПОЗИЦИЯ",
+      "regime": "УСТОЙЧИВА ВЪНШНА ПОЗИЦИЯ",
       "label_bg": "Външен сектор и курс",
-      "indicators_count": 4,
+      "indicators_count": 6,
       "key_readings": [
         {
           "label": "Износ USD (месечно YoY %)",
@@ -218,31 +219,30 @@
           "percentile": 95.9
         },
         {
+          "label": "Реален ефективен курс на юана (BIS, индекс)",
+          "value": 92.92,
+          "percentile": 30.6
+        },
+        {
+          "label": "Валутен курс CNY/USD (юана за 1 долар)",
+          "value": 6.6643,
+          "percentile": 24.4
+        },
+        {
           "label": "Внос USD (месечно YoY %)",
           "value": 41.6,
           "percentile": 97.5
-        },
-        {
-          "label": "Валутни резерви",
-          "value": 3405.178,
-          "percentile": 94.2
-        },
-        {
-          "label": "Текуща сметка - баланс (годишно, % от БВП)",
-          "value": 3.7697,
-          "percentile": null
         }
       ],
       "narrative": [
         "Износ +35.2% YoY (USD) — външното търсене подкрепя растежа.",
+        "Реален ефективен курс 92.9 (BIS) — по-висок индекс означава по-скъп юан и по-слаба ценова конкурентност.",
+        "CNY/USD 6.6643 — управляван флоат; PBoC контролира дневния курс.",
         "Текуща сметка +3.8% от БВП — голям излишък; износът компенсира слабото вътрешно търсене и носи търговско напрежение."
       ],
-      "health_z": 2.316,
-      "health_z_n": 4,
-      "health_z_excluded_stale": [
-        "CN_CNY_USD",
-        "CN_REER"
-      ]
+      "health_z": 1.191,
+      "health_z_n": 6,
+      "health_z_excluded_stale": []
     }
   },
   "top_anomalies": [
@@ -326,8 +326,8 @@
       "interpretation": "Преход — кредит и реален сектор не са ясно aligned; чакай следващ TSF/FAI print.",
       "slot_a_label": "Кредитна експанзия",
       "slot_b_label": "Имоти и инвестиции",
-      "breadth_a": 0.25,
-      "breadth_b": 0.417
+      "breadth_a": 0.4,
+      "breadth_b": 0.5
     },
     {
       "pair_id": "monetary_inflation_trap",
@@ -337,7 +337,7 @@
       "interpretation": "Policy trap — PBoC разхлабва, но инфлацията пада/е в дефлация. Трансмисията е счупена (Japan-style): по-ниските лихви не вдигат цените при deleveraging.",
       "slot_a_label": "Монетарно разхлабване",
       "slot_b_label": "Инфлация",
-      "breadth_a": 1.0,
+      "breadth_a": 0.75,
       "breadth_b": 0.0
     },
     {
