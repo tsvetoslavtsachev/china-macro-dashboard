@@ -1,7 +1,7 @@
 {
   "region": "CN",
-  "as_of_date": "2026-12-05",
-  "generated_at": "2026-12-05T11:21:07.649908+00:00Z",
+  "as_of_date": "2026-12-07",
+  "generated_at": "2026-12-07T17:47:14.869977+00:00Z",
   "executive_summary": {
     "composite_score": 38.9,
     "regime_key": "deteriorating",
@@ -159,9 +159,9 @@
         "Кредит към частния нефинансов сектор 204% от БВП (BIS) — debt overhang. Ограничава трансмисията на политиката.",
         "M2 растеж 7.1% YoY — исторически слаб. Лихвите паднаха, но кредитът не се ускорява (слаба трансмисия).",
         "3-месечен междубанков процент 1.51% — цената на краткосрочната ликвидност.",
-        "Доходност на 10г ДЦК 1.56% — пазарната цена на дълга; ниска доходност при слаб кредит чете дефлационни очаквания."
+        "Доходност на 10г ДЦК 1.55% — пазарната цена на дълга; ниска доходност при слаб кредит чете дефлационни очаквания."
       ],
-      "health_z": 0.816,
+      "health_z": 0.819,
       "health_z_n": 8,
       "health_z_excluded_stale": [
         "CN_BIS_CREDIT_GDP",
@@ -240,7 +240,7 @@
         "CNY/USD 6.6643 — управляван флоат; PBoC контролира дневния курс.",
         "Текуща сметка +3.8% от БВП — голям излишък; износът компенсира слабото вътрешно търсене и носи търговско напрежение."
       ],
-      "health_z": 1.191,
+      "health_z": 1.148,
       "health_z_n": 6,
       "health_z_excluded_stale": []
     }
@@ -260,7 +260,7 @@
       "is_new_extreme": true,
       "new_extreme_direction": "min",
       "stale": false,
-      "periods_behind": 0.47,
+      "periods_behind": 0.57,
       "narrative_hint": "Замества benchmark lending rate от 2019. Главен policy signal."
     },
     {
@@ -294,7 +294,7 @@
       "is_new_extreme": false,
       "new_extreme_direction": null,
       "stale": false,
-      "periods_behind": 0.71,
+      "periods_behind": 0.75,
       "narrative_hint": "Имплицитен дефлатор = номинален YoY − реален YoY (от НБС тримесечни данни). Отрицателен 12 поредни тримесечия (2Q2023–1Q2026) → debt-deflation. Ключов falsifier сигнал за recessionary режима."
     },
     {
@@ -311,7 +311,7 @@
       "is_new_extreme": true,
       "new_extreme_direction": "min",
       "stale": false,
-      "periods_behind": 2.13,
+      "periods_behind": 2.23,
       "narrative_hint": "НБС (чрез chinadata.live). ВНИМАНИЕ: това е темп от началото на годината (YTD), не месечен; през годината се изглажда и се нулира всеки януари/февруари. Дълбок и устойчив спад."
     }
   ],
@@ -333,11 +333,11 @@
       "pair_id": "monetary_inflation_trap",
       "name_bg": "Монетарно разхлабване × Инфлация",
       "question_bg": "Води ли разхлабването на PBoC до инфлация, или политиката бута в дефлация (policy trap)?",
-      "state": "transition",
-      "interpretation": "Преход — посоките на политиката и инфлацията не са ясно aligned.",
+      "state": "a_up_b_down",
+      "interpretation": "Policy trap — PBoC разхлабва, но инфлацията пада/е в дефлация. Трансмисията е счупена (Japan-style): по-ниските лихви не вдигат цените при deleveraging.",
       "slot_a_label": "Монетарно разхлабване",
       "slot_b_label": "Инфлация",
-      "breadth_a": 0.5,
+      "breadth_a": 0.75,
       "breadth_b": 0.0
     },
     {
