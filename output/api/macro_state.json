@@ -1,7 +1,7 @@
 {
   "region": "CN",
   "as_of_date": "2026-12-12",
-  "generated_at": "2026-12-12T10:42:46.416012+00:00Z",
+  "generated_at": "2026-12-12T17:33:00.126320+00:00Z",
   "executive_summary": {
     "composite_score": 39.1,
     "regime_key": "deteriorating",
@@ -206,7 +206,7 @@
       "health_z_excluded_stale": []
     },
     "external": {
-      "score": 67.1,
+      "score": 67.4,
       "direction": "expanding",
       "regime": "УСТОЙЧИВА ВЪНШНА ПОЗИЦИЯ",
       "label_bg": "Външен сектор и курс",
@@ -239,7 +239,7 @@
         "CNY/USD 6.6701 — управляван флоат; PBoC контролира дневния курс.",
         "Текуща сметка +3.8% от БВП — голям излишък; износът компенсира слабото вътрешно търсене и носи търговско напрежение."
       ],
-      "health_z": 1.09,
+      "health_z": 1.089,
       "health_z_n": 6,
       "health_z_excluded_stale": []
     }
