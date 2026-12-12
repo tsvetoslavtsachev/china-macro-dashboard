@@ -1,6 +1,6 @@
 {
   "region": "CN",
-  "last_updated": "2026-12-07T17:47:14.947225+00:00Z",
+  "last_updated": "2026-12-12T06:07:34.916707+00:00Z",
   "years_included": 10,
   "series_count": 51,
   "series": {
@@ -28,7 +28,7 @@
         "score": 17.2,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 0.93
+        "periods_behind": 0.95
       },
       "chart": {
         "dates": [
@@ -81,7 +81,7 @@
         "score": 26.0,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 0.93
+        "periods_behind": 0.95
       },
       "chart": {
         "dates": [
@@ -134,7 +134,7 @@
         "score": 9.0,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 0.93
+        "periods_behind": 0.95
       },
       "chart": {
         "dates": [
@@ -187,7 +187,7 @@
         "score": 23.2,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 0.93
+        "periods_behind": 0.95
       },
       "chart": {
         "dates": [
@@ -240,7 +240,7 @@
         "score": 24.8,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 0.93
+        "periods_behind": 0.95
       },
       "chart": {
         "dates": [
@@ -293,7 +293,7 @@
         "score": 25.4,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 0.93
+        "periods_behind": 0.95
       },
       "chart": {
         "dates": [
@@ -346,7 +346,7 @@
         "score": 38.1,
         "regime": "ВЛОШАВАЩ СЕ",
         "stale": false,
-        "periods_behind": 0.93
+        "periods_behind": 0.95
       },
       "chart": {
         "dates": [
@@ -399,7 +399,7 @@
         "score": 0.4,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 0.93
+        "periods_behind": 0.95
       },
       "chart": {
         "dates": [
@@ -452,7 +452,7 @@
         "score": 16.2,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 0.93
+        "periods_behind": 0.95
       },
       "chart": {
         "dates": [
@@ -505,7 +505,7 @@
         "score": 77.7,
         "regime": "ЗДРАВ",
         "stale": false,
-        "periods_behind": 0.93
+        "periods_behind": 0.95
       },
       "chart": {
         "dates": [
@@ -558,7 +558,7 @@
         "score": 51.7,
         "regime": "СМЕСЕН",
         "stale": false,
-        "periods_behind": 0.93
+        "periods_behind": 0.95
       },
       "chart": {
         "dates": [
@@ -611,7 +611,7 @@
         "score": 16.4,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 0.93
+        "periods_behind": 0.95
       },
       "chart": {
         "dates": [
@@ -655,16 +655,16 @@
         "narrative_hint": "Свеж месечен CPI YoY от НБС (akshare) — заменя застоялия IMF CN_CPI_INDEX (2025-07). Рефлира към +1.2% (2026-04) от −0.3% (2025-09) → потребителската дефлация отслабва. Дълга история за percentile."
       },
       "latest": {
-        "date": "2026-10-01",
-        "value": 0.7,
-        "percentile": 31.4,
+        "date": "2026-11-01",
+        "value": 0.6,
+        "percentile": 30.6,
         "percentile_window": "10г",
         "z_score": -0.45,
         "z_raw": -0.45,
         "score": 38.9,
         "regime": "ВЛОШАВАЩ СЕ",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 1.37
       },
       "chart": {
         "dates": [
@@ -785,7 +785,8 @@
           "2026-07-01",
           "2026-08-01",
           "2026-09-01",
-          "2026-10-01"
+          "2026-10-01",
+          "2026-11-01"
         ],
         "values": [
           2.5,
@@ -905,7 +906,8 @@
           0.5,
           0.8,
           0.9,
-          0.7
+          0.7,
+          0.6
         ]
       }
     },
@@ -924,16 +926,16 @@
         "narrative_hint": "Свеж месечен PPI YoY от НБС (akshare) — замества мъртвия IMF/IFS PPI (замръзнал 2022-12). Отрицателен от 2022 → дефлация в производствения сектор. Дълга история за percentile."
       },
       "latest": {
-        "date": "2026-10-01",
-        "value": 5.7,
-        "percentile": 80.2,
+        "date": "2026-11-01",
+        "value": 5.3,
+        "percentile": 76.0,
         "percentile_window": "10г",
-        "z_score": 1.26,
-        "z_raw": 1.26,
-        "score": 77.9,
+        "z_score": 1.17,
+        "z_raw": 1.17,
+        "score": 76.3,
         "regime": "ЗДРАВ",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 1.37
       },
       "chart": {
         "dates": [
@@ -1054,7 +1056,8 @@
           "2026-07-01",
           "2026-08-01",
           "2026-09-01",
-          "2026-10-01"
+          "2026-10-01",
+          "2026-11-01"
         ],
         "values": [
           6.9,
@@ -1174,7 +1177,8 @@
           3.5,
           3.8,
           5.0,
-          5.7
+          5.7,
+          5.3
         ]
       }
     },
@@ -1202,7 +1206,7 @@
         "score": 20.6,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -1480,7 +1484,7 @@
         "score": 33.6,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -1749,7 +1753,7 @@
         "score": 8.5,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -2018,7 +2022,7 @@
         "score": 17.6,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -2287,13 +2291,10 @@
         "score": 99.8,
         "regime": "ЕКСПАНЗИОНЕН",
         "stale": false,
-        "periods_behind": 0.57
+        "periods_behind": 0.73
       },
       "chart": {
         "dates": [
-          "2016-12-07",
-          "2016-12-08",
-          "2016-12-09",
           "2016-12-12",
           "2016-12-13",
           "2016-12-14",
@@ -3382,9 +3383,6 @@
           4.3,
           4.3,
           4.3,
-          4.3,
-          4.3,
-          4.3,
           4.31,
           4.31,
           4.31,
@@ -3842,7 +3840,7 @@
         "score": 82.4,
         "regime": "ЕКСПАНЗИОНЕН",
         "stale": false,
-        "periods_behind": 0.57
+        "periods_behind": 0.73
       },
       "chart": {
         "dates": [
@@ -4051,7 +4049,7 @@
         "score": 35.7,
         "regime": "ВЛОШАВАЩ СЕ",
         "stale": false,
-        "periods_behind": 1.2
+        "periods_behind": 1.37
       },
       "chart": {
         "dates": [
@@ -4322,7 +4320,7 @@
         "score": 21.2,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 1.2
+        "periods_behind": 1.37
       },
       "chart": {
         "dates": [
@@ -4593,7 +4591,7 @@
         "score": 68.4,
         "regime": "ЗДРАВ",
         "stale": false,
-        "periods_behind": 1.2
+        "periods_behind": 1.37
       },
       "chart": {
         "dates": [
@@ -4864,7 +4862,7 @@
         "score": 36.1,
         "regime": "ВЛОШАВАЩ СЕ",
         "stale": false,
-        "periods_behind": 1.2
+        "periods_behind": 1.37
       },
       "chart": {
         "dates": [
@@ -5144,7 +5142,7 @@
         "score": 35.4,
         "regime": "ВЛОШАВАЩ СЕ",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -5373,7 +5371,7 @@
         "score": 30.6,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -5602,7 +5600,7 @@
         "score": 14.7,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -5831,16 +5829,16 @@
         }
       },
       "latest": {
-        "date": "2026-10-01",
-        "value": 35.2,
-        "percentile": 95.9,
+        "date": "2026-11-01",
+        "value": 30.2,
+        "percentile": 92.6,
         "percentile_window": "10г",
-        "z_score": 2.75,
-        "z_raw": 2.75,
-        "score": 94.0,
+        "z_score": 2.23,
+        "z_raw": 2.23,
+        "score": 90.3,
         "regime": "ЕКСПАНЗИОНЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 1.37
       },
       "chart": {
         "dates": [
@@ -5961,7 +5959,8 @@
           "2026-07-01",
           "2026-08-01",
           "2026-09-01",
-          "2026-10-01"
+          "2026-10-01",
+          "2026-11-01"
         ],
         "values": [
           6.6,
@@ -6081,7 +6080,8 @@
           23.8,
           24.9,
           36.3,
-          35.2
+          35.2,
+          30.2
         ]
       }
     },
@@ -6105,16 +6105,16 @@
         }
       },
       "latest": {
-        "date": "2026-10-01",
-        "value": 41.6,
+        "date": "2026-11-01",
+        "value": 41.8,
         "percentile": 97.5,
         "percentile_window": "10г",
-        "z_score": 2.57,
-        "z_raw": 2.57,
-        "score": 92.9,
+        "z_score": 2.59,
+        "z_raw": 2.59,
+        "score": 93.0,
         "regime": "ЕКСПАНЗИОНЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 1.37
       },
       "chart": {
         "dates": [
@@ -6235,7 +6235,8 @@
           "2026-07-01",
           "2026-08-01",
           "2026-09-01",
-          "2026-10-01"
+          "2026-10-01",
+          "2026-11-01"
         ],
         "values": [
           17.0,
@@ -6355,7 +6356,8 @@
           27.6,
           28.4,
           31.1,
-          41.6
+          41.6,
+          41.8
         ]
       }
     },
@@ -6383,7 +6385,7 @@
         "score": 91.3,
         "regime": "ЕКСПАНЗИОНЕН",
         "stale": false,
-        "periods_behind": 1.2
+        "periods_behind": 1.37
       },
       "chart": {
         "dates": [
@@ -6645,22 +6647,19 @@
         "narrative_hint": "Sovereign benchmark. CGB-UST 10Y spread = capital flow incentive."
       },
       "latest": {
-        "date": "2026-12-07",
-        "value": 1.5484,
+        "date": "2026-12-11",
+        "value": 1.5173,
         "percentile": 0.0,
         "percentile_window": "10г",
-        "z_score": 2.03,
-        "z_raw": -2.03,
-        "score": 88.4,
+        "z_score": 2.07,
+        "z_raw": -2.07,
+        "score": 88.8,
         "regime": "ЕКСПАНЗИОНЕН",
         "stale": false,
-        "periods_behind": 0.0
+        "periods_behind": 1.0
       },
       "chart": {
         "dates": [
-          "2016-12-07",
-          "2016-12-08",
-          "2016-12-09",
           "2016-12-12",
           "2016-12-13",
           "2016-12-14",
@@ -9157,12 +9156,13 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
         ],
         "values": [
-          3.0877,
-          3.0753,
-          3.0853,
           3.1458,
           3.1863,
           3.2186,
@@ -11659,7 +11659,11 @@
           1.5509,
           1.5578,
           1.558,
-          1.5484
+          1.5484,
+          1.5461,
+          1.5368,
+          1.5245,
+          1.5173
         ]
       }
     },
@@ -11696,7 +11700,7 @@
         "score": 66.3,
         "regime": "ЗДРАВ",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -11932,16 +11936,16 @@
         "narrative_hint": "Цените без храните и енергията. Ниско и падащо значи слабо търсене и дефлационен натиск. Историята в NBS е от 2021 (кошницата 2021-2025 и 2026-)."
       },
       "latest": {
-        "date": "2026-10-01",
+        "date": "2026-11-01",
         "value": 0.8,
-        "percentile": 47.1,
+        "percentile": 46.5,
         "percentile_window": "10г",
         "z_score": 0.0,
         "z_raw": 0.0,
         "score": 50.0,
         "regime": "СМЕСЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 1.37
       },
       "chart": {
         "dates": [
@@ -12014,7 +12018,8 @@
           "2026-07-01",
           "2026-08-01",
           "2026-09-01",
-          "2026-10-01"
+          "2026-10-01",
+          "2026-11-01"
         ],
         "values": [
           -0.3,
@@ -12086,6 +12091,7 @@
           0.9,
           1.0,
           1.0,
+          0.8,
           0.8
         ]
       }
@@ -12114,7 +12120,7 @@
         "score": 24.5,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -12383,7 +12389,7 @@
         "score": 25.9,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 0.75
+        "periods_behind": 0.8
       },
       "chart": {
         "dates": [
@@ -12487,22 +12493,19 @@
         "narrative_hint": "Колко повече плащат добрите фирми от държавата за заем за 3 години. Разширяване значи страх на пазара."
       },
       "latest": {
-        "date": "2026-12-07",
-        "value": 43.56,
-        "percentile": 23.0,
+        "date": "2026-12-11",
+        "value": 47.72,
+        "percentile": 31.5,
         "percentile_window": "10г",
-        "z_score": 0.66,
-        "z_raw": -0.66,
-        "score": 65.9,
-        "regime": "ЗДРАВ",
+        "z_score": 0.51,
+        "z_raw": -0.51,
+        "score": 62.5,
+        "regime": "СМЕСЕН",
         "stale": false,
-        "periods_behind": 0.0
+        "periods_behind": 1.0
       },
       "chart": {
         "dates": [
-          "2016-12-07",
-          "2016-12-08",
-          "2016-12-09",
           "2016-12-12",
           "2016-12-13",
           "2016-12-14",
@@ -14999,12 +15002,13 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
         ],
         "values": [
-          111.82,
-          104.3,
-          103.77,
           106.62,
           113.79,
           120.59,
@@ -17501,7 +17505,11 @@
           46.3,
           44.7,
           43.7,
-          43.56
+          43.56,
+          43.43,
+          45.75,
+          46.52,
+          47.72
         ]
       }
     },
@@ -17529,7 +17537,7 @@
         "score": 51.2,
         "regime": "СМЕСЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -17782,7 +17790,7 @@
         "score": 38.2,
         "regime": "ВЛОШАВАЩ СЕ",
         "stale": false,
-        "periods_behind": 0.75
+        "periods_behind": 0.8
       },
       "chart": {
         "dates": [
@@ -17855,7 +17863,7 @@
         "score": 99.8,
         "regime": "ЕКСПАНЗИОНЕН",
         "stale": false,
-        "periods_behind": 0.75
+        "periods_behind": 0.8
       },
       "chart": {
         "dates": [
@@ -17911,16 +17919,16 @@
         "narrative_hint": "BIS канонична серия за credit-to-GDP (тримесечна, през FRED QCNPAM770A). По-свежа и стандартна от годишния WB CN_CREDIT_PRIVATE. Базата за China Credit Impulse. Висок дял = debt overhang → invert."
       },
       "latest": {
-        "date": "2026-03-31",
-        "value": 204.1,
-        "percentile": 97.6,
+        "date": "2026-06-30",
+        "value": 202.1,
+        "percentile": 95.1,
         "percentile_window": "10г",
-        "z_score": -2.06,
-        "z_raw": 2.06,
-        "score": 11.3,
-        "regime": "ЗАСТОЯЛ",
-        "stale": true,
-        "periods_behind": 2.76
+        "z_score": -1.57,
+        "z_raw": 1.57,
+        "score": 17.3,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 1.81
       },
       "chart": {
         "dates": [
@@ -17961,7 +17969,8 @@
           "2025-06-30",
           "2025-09-30",
           "2025-12-31",
-          "2026-03-31"
+          "2026-03-31",
+          "2026-06-30"
         ],
         "values": [
           188.5,
@@ -17973,35 +17982,36 @@
           180.8,
           179.0,
           177.3,
-          180.4,
+          180.5,
           180.1,
           180.2,
           179.9,
           189.5,
           193.8,
           194.7,
-          192.4,
+          192.5,
           190.2,
           187.5,
-          185.5,
-          182.5,
-          185.5,
-          187.3,
-          187.6,
-          187.3,
-          193.2,
-          193.5,
-          194.0,
+          185.4,
+          182.4,
+          185.4,
+          187.2,
+          187.5,
+          187.1,
           193.0,
+          193.4,
+          193.9,
+          192.9,
+          198.0,
           198.2,
-          198.4,
-          198.8,
-          197.9,
-          201.9,
-          201.8,
-          201.5,
-          200.8,
-          204.1
+          198.7,
+          197.7,
+          201.7,
+          201.7,
+          201.3,
+          200.6,
+          204.0,
+          202.1
         ]
       }
     },
@@ -18020,22 +18030,19 @@
         "narrative_hint": "Управляван флоат. PBoC контролира дневния band. Отслабването на CNY е инструмент за export competitiveness, но предизвиква capital outflows."
       },
       "latest": {
-        "date": "2026-11-23",
-        "value": 6.6643,
-        "percentile": 24.4,
+        "date": "2026-12-04",
+        "value": 6.6701,
+        "percentile": 25.1,
         "percentile_window": "10г",
-        "z_score": -0.65,
-        "z_raw": -0.65,
-        "score": 34.3,
+        "z_score": -0.63,
+        "z_raw": -0.63,
+        "score": 34.7,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 14.0
+        "periods_behind": 8.0
       },
       "chart": {
         "dates": [
-          "2016-12-07",
-          "2016-12-08",
-          "2016-12-09",
           "2016-12-12",
           "2016-12-13",
           "2016-12-14",
@@ -20519,12 +20526,17 @@
           "2026-11-18",
           "2026-11-19",
           "2026-11-20",
-          "2026-11-23"
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
         ],
         "values": [
-          6.878,
-          6.8771,
-          6.9042,
           6.9045,
           6.8984,
           6.9025,
@@ -23008,7 +23020,15 @@
           6.6676,
           6.6665,
           6.677,
-          6.6643
+          6.6643,
+          6.664,
+          6.6752,
+          6.6542,
+          6.6522,
+          6.6633,
+          6.6606,
+          6.66,
+          6.6701
         ]
       }
     },
@@ -23036,7 +23056,7 @@
         "score": 25.5,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 1.76
+        "periods_behind": 1.81
       },
       "chart": {
         "dates": [
@@ -23147,7 +23167,7 @@
         "score": 68.7,
         "regime": "ЗДРАВ",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -23416,7 +23436,7 @@
         "score": 88.9,
         "regime": "ЗАСТОЯЛ",
         "stale": true,
-        "periods_behind": 3.23
+        "periods_behind": 3.4
       },
       "chart": {
         "dates": [
@@ -23683,7 +23703,7 @@
         "score": 36.8,
         "regime": "ВЛОШАВАЩ СЕ",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -23784,7 +23804,7 @@
         "score": 27.4,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -23845,7 +23865,7 @@
         "score": 17.3,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -24094,7 +24114,7 @@
         "score": 38.1,
         "regime": "ВЛОШАВАЩ СЕ",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -24299,7 +24319,7 @@
         "score": 50.0,
         "regime": "СМЕСЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -24568,7 +24588,7 @@
         "score": 31.0,
         "regime": "РЕЦЕСИОНЕН",
         "stale": false,
-        "periods_behind": 2.23
+        "periods_behind": 2.4
       },
       "chart": {
         "dates": [
@@ -24773,7 +24793,7 @@
         "score": 64.1,
         "regime": "ЗАСТОЯЛ",
         "stale": true,
-        "periods_behind": 3.23
+        "periods_behind": 3.4
       },
       "chart": {
         "dates": [
