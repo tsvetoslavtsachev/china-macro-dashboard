@@ -1,9 +1,115 @@
 {
   "region": "CN",
-  "last_updated": "2026-12-12T10:37:43.680116+00:00Z",
+  "last_updated": "2026-12-12T10:42:46.466279+00:00Z",
   "years_included": 10,
-  "series_count": 40,
+  "series_count": 51,
   "series": {
+    "CN_GDP_GROWTH": {
+      "meta": {
+        "name_bg": "БВП — реален растеж (YoY %)",
+        "name_en": "GDP Growth Rate (annual %)",
+        "lens": "growth",
+        "lens_all": [
+          "growth"
+        ],
+        "peer_group": "gdp",
+        "transform": "level",
+        "is_rate": true,
+        "release_schedule": "annually",
+        "narrative_hint": "Официален таргет ~5%. Политически чувствителен. GDP deflator отрицателен → реалният растеж е надценен спрямо номиналния."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 4.95994886240992,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 17.2,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.95
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          6.7736886867727,
+          6.89123916636191,
+          6.757806142324,
+          6.06737806333672,
+          2.33950385203023,
+          8.57038414981781,
+          3.13385438394069,
+          5.41600334492955,
+          4.95830378788091,
+          4.95994886240992
+        ]
+      }
+    },
+    "CN_INDUSTRY_GROWTH": {
+      "meta": {
+        "name_bg": "Индустрия — реален растеж (YoY %)",
+        "name_en": "Industry Value Added Growth (annual %)",
+        "lens": "growth",
+        "lens_all": [
+          "growth"
+        ],
+        "peer_group": "gdp",
+        "transform": "level",
+        "is_rate": true,
+        "release_schedule": "annually",
+        "narrative_hint": "По-малко манипулируема от headline GDP. Включва производство, строителство, добив."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 4.49886734073735,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 26.0,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.95
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          6.03148306002998,
+          5.86828950808649,
+          5.79240682708053,
+          4.55179328477682,
+          2.13483030055686,
+          8.20876799949109,
+          2.30106037567982,
+          4.37235835889376,
+          5.04781396356191,
+          4.49886734073735
+        ]
+      }
+    },
     "CN_SERVICES_GROWTH": {
       "meta": {
         "name_bg": "Услуги — реален растеж (YoY %)",
@@ -54,6 +160,483 @@
           6.27913995053039,
           5.0721289191593,
           5.38632588546307
+        ]
+      }
+    },
+    "CN_MANUFACTURING_GDP": {
+      "meta": {
+        "name_bg": "Производство — дял от БВП (%)",
+        "name_en": "Manufacturing, Value Added (% of GDP)",
+        "lens": "growth",
+        "lens_all": [
+          "growth"
+        ],
+        "peer_group": "gdp",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "Намалява структурно (~25% 2024). Китай се опитва да задържи manufacturing base срещу reshoring натиска."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 24.7344421687689,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 23.2,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.95
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          27.5237594259275,
+          27.5998559245177,
+          27.34341880328,
+          26.2594662949297,
+          25.5809804288007,
+          26.621932558827,
+          25.9806695043084,
+          25.0144267929987,
+          24.8415841892631,
+          24.7344421687689
+        ]
+      }
+    },
+    "CN_CPI_YOY": {
+      "meta": {
+        "name_bg": "ИПЦ — инфлация (YoY %)",
+        "name_en": "CPI Inflation (annual %)",
+        "lens": "inflation",
+        "lens_all": [
+          "inflation"
+        ],
+        "peer_group": "cpi",
+        "transform": "level",
+        "is_rate": true,
+        "release_schedule": "annually",
+        "narrative_hint": "Близо до нула (0.22% 2024). Дефлационен риск — Japan-style deflation scenario е реален."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 0.0595646916565402,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 24.8,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.95
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          2.00000182191943,
+          1.59313600071435,
+          2.07479039965576,
+          2.89923416358226,
+          2.41942189457782,
+          0.981015135544881,
+          1.9735755573905,
+          0.23483682889305,
+          0.218128938439177,
+          0.0595646916565402
+        ]
+      }
+    },
+    "CN_GDP_DEFLATOR": {
+      "meta": {
+        "name_bg": "БВП дефлатор (YoY %)",
+        "name_en": "GDP Deflator Growth (annual %)",
+        "lens": "inflation",
+        "lens_all": [
+          "inflation"
+        ],
+        "peer_group": "cpi",
+        "transform": "level",
+        "is_rate": true,
+        "release_schedule": "annually",
+        "narrative_hint": "Отрицателен (-0.71% 2024) → номиналният GDP расте по-бавно от реалния. Широка дефлация в икономиката."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": -0.92233523175824,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 25.4,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.95
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          1.47921554986996,
+          4.1460488720143,
+          3.46684316501813,
+          1.31658042560161,
+          0.530673291065554,
+          4.47357358503608,
+          1.93460467589577,
+          -0.50679941802575,
+          -0.764066117400986,
+          -0.92233523175824
+        ]
+      }
+    },
+    "CN_UNEMPLOYMENT": {
+      "meta": {
+        "name_bg": "Безработица — официална (ILO, %)",
+        "name_en": "Unemployment Rate (ILO, %)",
+        "lens": "labor",
+        "lens_all": [
+          "labor"
+        ],
+        "peer_group": "unemployment",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "Официалната 'surveyed urban unemployment rate' (~5%) е широко считана за подценена. Не включва мигрантски работници и неформалния сектор."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 4.615,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 38.1,
+        "regime": "ВЛОШАВАЩ СЕ",
+        "stale": false,
+        "periods_behind": 0.95
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          4.56,
+          4.47,
+          4.31,
+          4.56,
+          5.0,
+          4.55,
+          4.98,
+          4.67,
+          4.59,
+          4.615
+        ]
+      }
+    },
+    "CN_YOUTH_UNEMPLOYMENT": {
+      "meta": {
+        "name_bg": "Младежка безработица (16-24 г., %)",
+        "name_en": "Youth Unemployment Rate (15-24, %)",
+        "lens": "labor",
+        "lens_all": [
+          "labor"
+        ],
+        "peer_group": "unemployment",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "Рекорд 21.3% юни 2023. НБС спря публикуването за 6 месеца. Структурен проблем — образователна система произвежда повече дипломирани, отколкото пазарът може да абсорбира."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 15.795,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 0.4,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.95
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          10.574,
+          10.431,
+          9.674,
+          10.681,
+          12.65,
+          12.404,
+          14.673,
+          15.562,
+          15.044,
+          15.795
+        ]
+      }
+    },
+    "CN_LABOR_PARTICIPATION": {
+      "meta": {
+        "name_bg": "Коефициент на участие в работната сила (%)",
+        "name_en": "Labor Force Participation Rate (%)",
+        "lens": "labor",
+        "lens_all": [
+          "labor"
+        ],
+        "peer_group": "unemployment",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "Демографски натиск — стареещо население намалява работната сила. Структурен headwind за растежа."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 64.551,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 16.2,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.95
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          68.88,
+          68.35,
+          67.81,
+          67.38,
+          65.721,
+          67.11,
+          65.8,
+          65.83,
+          64.91,
+          64.551
+        ]
+      }
+    },
+    "CN_CURRENT_ACCOUNT": {
+      "meta": {
+        "name_bg": "Текуща сметка — баланс (% от БВП)",
+        "name_en": "Current Account Balance (% of GDP)",
+        "lens": "external",
+        "lens_all": [
+          "external"
+        ],
+        "peer_group": "trade",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "Рекорден излишък 2.26% GDP (2024). Търговски напрежения с US/EU. Exports boom компенсира слабото вътрешно търсене."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 3.76972243689338,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 77.7,
+        "regime": "ЗДРАВ",
+        "stale": false,
+        "periods_behind": 0.95
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          1.67018709565351,
+          1.50488723669315,
+          0.170563391928727,
+          0.619961080716059,
+          1.49179592498581,
+          1.6339546037037,
+          2.20640460953833,
+          1.40681103517506,
+          2.46818591485776,
+          3.76972243689338
+        ]
+      }
+    },
+    "CN_EXPORTS_GDP": {
+      "meta": {
+        "name_bg": "Износ — дял от БВП (%)",
+        "name_en": "Exports of Goods and Services (% of GDP)",
+        "lens": "property",
+        "lens_all": [
+          "property"
+        ],
+        "peer_group": "trade",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "20% от GDP. Export-led growth модел. Тарифните войни с US/EU са директна заплаха за тази компонента."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 21.0711983566772,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 51.7,
+        "regime": "СМЕСЕН",
+        "stale": false,
+        "periods_behind": 0.95
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          19.2036507365412,
+          19.3356301657728,
+          18.770519802938,
+          18.1398222864053,
+          18.2696013805051,
+          19.4350556514909,
+          20.227756033041,
+          19.4023091648376,
+          20.4428283665891,
+          21.0711983566772
+        ]
+      }
+    },
+    "CN_FDI_GDP": {
+      "meta": {
+        "name_bg": "ПЧИ — входящи (% от БВП)",
+        "name_en": "FDI Inflows (% of GDP)",
+        "lens": "property",
+        "lens_all": [
+          "property"
+        ],
+        "peer_group": "investment",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "Срина се до 0.10% GDP (2024) — исторически минимум. Геополитически de-risking от западни компании. Структурна промяна в глобалните вериги на доставки."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 0.410194399848574,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 16.4,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.95
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          1.52539470315394,
+          1.32468971748482,
+          1.66361992284408,
+          1.28549226847992,
+          1.68770756292082,
+          1.8903454142588,
+          1.03841365474349,
+          0.280991103634816,
+          0.227695125306895,
+          0.410194399848574
         ]
       }
     },
