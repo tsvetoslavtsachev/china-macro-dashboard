@@ -1,14 +1,14 @@
 {
   "region": "CN",
-  "as_of_date": "2026-12-07",
-  "generated_at": "2026-12-07T17:47:14.869977+00:00Z",
+  "as_of_date": "2026-12-14",
+  "generated_at": "2026-12-14T23:43:43.092432+00:00Z",
   "executive_summary": {
     "composite_score": 38.9,
     "regime_key": "deteriorating",
     "regime_label_bg": "ВЛОШАВАЩ СЕ",
     "lenses_backed": "6/6",
     "css_class": null,
-    "narrative": "Претеглен композитен macro score 38.9/100 → режим „ВЛОШАВАЩ СЕ“ (6/6 лещи). 6 лещи, 4 flagged аномалии, 3 cross-lens двойки.",
+    "narrative": "Претеглен композитен macro score 38.9/100 → режим „ВЛОШАВАЩ СЕ“ (6/6 лещи). 6 лещи, 5 flagged аномалии, 3 cross-lens двойки.",
     "supporting_signals": [],
     "primary_driver": null
   },
@@ -53,7 +53,7 @@
       ]
     },
     "inflation": {
-      "score": 46.6,
+      "score": 47.0,
       "direction": "mixed",
       "regime": "ЦЕНОВА СТАБИЛНОСТ",
       "label_bg": "Инфлация и цени",
@@ -61,13 +61,13 @@
       "key_readings": [
         {
           "label": "ИПЦ — инфлация (месечен YoY %)",
-          "value": 0.7,
-          "percentile": 31.4
+          "value": 0.6,
+          "percentile": 30.6
         },
         {
           "label": "ИПП — производствени цени (месечен YoY %)",
-          "value": 5.7,
-          "percentile": 80.2
+          "value": 5.3,
+          "percentile": 76.0
         },
         {
           "label": "БВП дефлатор (тримесечен YoY %)",
@@ -77,16 +77,16 @@
         {
           "label": "Базисна инфлация без храни и енергия (месечен YoY %)",
           "value": 0.8,
-          "percentile": 47.1
+          "percentile": 46.5
         }
       ],
       "narrative": [
-        "CPI 0.7% YoY — близо до нула, но рефлира от отрицателните стойности на 2025.",
-        "PPI +5.7% YoY — производствените цени излязоха от дефлация (от ~−3.6% средата на 2025). Край на 3-годишния PPI спад.",
+        "CPI 0.6% YoY — близо до нула, но рефлира от отрицателните стойности на 2025.",
+        "PPI +5.3% YoY — производствените цени излязоха от дефлация (от ~−3.6% средата на 2025). Край на 3-годишния PPI спад.",
         "БВП дефлатор +1.50% — обратно положителен; край на debt-deflation."
       ],
       "comparability_note": "несравнима между региони по дизайн — CN линейна дефлационна леща (абсолютни котви) vs US/EU U-форма около 2%",
-      "health_z": 2.345,
+      "health_z": 2.315,
       "health_z_n": 4,
       "health_z_excluded_stale": []
     },
@@ -127,7 +127,7 @@
       "health_z_excluded_stale": []
     },
     "credit": {
-      "score": 40.9,
+      "score": 41.5,
       "direction": "mixed",
       "regime": "УМЕРЕНО ЗАТЯГАНЕ",
       "label_bg": "Монетарна политика и кредит",
@@ -145,8 +145,8 @@
         },
         {
           "label": "Кредит към частния нефинансов сектор (% от БВП, BIS)",
-          "value": 204.1,
-          "percentile": 97.6
+          "value": 202.1,
+          "percentile": 95.1
         },
         {
           "label": "M2 паричен агрегат (месечен YoY %)",
@@ -156,15 +156,14 @@
       ],
       "narrative": [
         "1Y LPR 3.00% — на/близо до исторически дъна; активен easing цикъл.",
-        "Кредит към частния нефинансов сектор 204% от БВП (BIS) — debt overhang. Ограничава трансмисията на политиката.",
+        "Кредит към частния нефинансов сектор 202% от БВП (BIS) — debt overhang. Ограничава трансмисията на политиката.",
         "M2 растеж 7.1% YoY — исторически слаб. Лихвите паднаха, но кредитът не се ускорява (слаба трансмисия).",
         "3-месечен междубанков процент 1.51% — цената на краткосрочната ликвидност.",
-        "Доходност на 10г ДЦК 1.55% — пазарната цена на дълга; ниска доходност при слаб кредит чете дефлационни очаквания."
+        "Доходност на 10г ДЦК 1.51% — пазарната цена на дълга; ниска доходност при слаб кредит чете дефлационни очаквания."
       ],
-      "health_z": 0.819,
-      "health_z_n": 8,
+      "health_z": 0.799,
+      "health_z_n": 9,
       "health_z_excluded_stale": [
-        "CN_BIS_CREDIT_GDP",
         "CN_INTERBANK_3M"
       ]
     },
@@ -207,7 +206,7 @@
       "health_z_excluded_stale": []
     },
     "external": {
-      "score": 68.5,
+      "score": 66.6,
       "direction": "expanding",
       "regime": "УСТОЙЧИВА ВЪНШНА ПОЗИЦИЯ",
       "label_bg": "Външен сектор и курс",
@@ -215,8 +214,8 @@
       "key_readings": [
         {
           "label": "Износ USD (месечно YoY %)",
-          "value": 35.2,
-          "percentile": 95.9
+          "value": 30.2,
+          "percentile": 92.6
         },
         {
           "label": "Реален ефективен курс на юана (BIS, индекс)",
@@ -225,22 +224,22 @@
         },
         {
           "label": "Валутен курс CNY/USD (юана за 1 долар)",
-          "value": 6.6643,
-          "percentile": 24.4
+          "value": 6.6808,
+          "percentile": 26.1
         },
         {
           "label": "Внос USD (месечно YoY %)",
-          "value": 41.6,
+          "value": 41.8,
           "percentile": 97.5
         }
       ],
       "narrative": [
-        "Износ +35.2% YoY (USD) — външното търсене подкрепя растежа.",
+        "Износ +30.2% YoY (USD) — външното търсене подкрепя растежа.",
         "Реален ефективен курс 92.9 (BIS) — по-висок индекс означава по-скъп юан и по-слаба ценова конкурентност.",
-        "CNY/USD 6.6643 — управляван флоат; PBoC контролира дневния курс.",
+        "CNY/USD 6.6808 — управляван флоат; PBoC контролира дневния курс.",
         "Текуща сметка +3.8% от БВП — голям излишък; износът компенсира слабото вътрешно търсене и носи търговско напрежение."
       ],
-      "health_z": 1.148,
+      "health_z": 1.062,
       "health_z_n": 6,
       "health_z_excluded_stale": []
     }
@@ -260,7 +259,7 @@
       "is_new_extreme": true,
       "new_extreme_direction": "min",
       "stale": false,
-      "periods_behind": 0.57,
+      "periods_behind": 0.8,
       "narrative_hint": "Замества benchmark lending rate от 2019. Главен policy signal."
     },
     {
@@ -277,7 +276,7 @@
       "is_new_extreme": true,
       "new_extreme_direction": "max",
       "stale": false,
-      "periods_behind": 0.93,
+      "periods_behind": 0.95,
       "narrative_hint": "Рекорд 21.3% юни 2023. НБС спря публикуването за 6 месеца. Структурен проблем — образователна система произвежда повече дипломирани, отколкото пазарът може да абсорбира."
     },
     {
@@ -294,7 +293,7 @@
       "is_new_extreme": false,
       "new_extreme_direction": null,
       "stale": false,
-      "periods_behind": 0.75,
+      "periods_behind": 0.82,
       "narrative_hint": "Имплицитен дефлатор = номинален YoY − реален YoY (от НБС тримесечни данни). Отрицателен 12 поредни тримесечия (2Q2023–1Q2026) → debt-deflation. Ключов falsifier сигнал за recessionary режима."
     },
     {
@@ -311,8 +310,25 @@
       "is_new_extreme": true,
       "new_extreme_direction": "min",
       "stale": false,
-      "periods_behind": 2.23,
+      "periods_behind": 2.47,
       "narrative_hint": "НБС (чрез chinadata.live). ВНИМАНИЕ: това е темп от началото на годината (YTD), не месечен; през годината се изглажда и се нулира всеки януари/февруари. Дълбок и устойчив спад."
+    },
+    {
+      "series_id": "CN_CGB_10Y",
+      "name_bg": "10Y China Government Bond yield",
+      "lens": [
+        "credit"
+      ],
+      "peer_group": "rates",
+      "z_score": -2.017,
+      "direction": "down",
+      "current_value": 1.5077,
+      "last_date": "2026-12-14",
+      "is_new_extreme": true,
+      "new_extreme_direction": "min",
+      "stale": false,
+      "periods_behind": 0.0,
+      "narrative_hint": "Sovereign benchmark. CGB-UST 10Y spread = capital flow incentive."
     }
   ],
   "anomalies_stale_excluded": 0,

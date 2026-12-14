@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-14",
+  "generated_on": "2026-12-14",
+  "regime_label": "deteriorating",
+  "regime_label_bg": "ВЛОШАВАЩ СЕ",
+  "cross_lens_states": {
+    "credit_real_economy": "transition",
+    "monetary_inflation_trap": "a_up_b_down",
+    "external_domestic_balance": "insufficient_data"
+  },
+  "breadth_by_pg": {
+    "growth/diffusion_indices": 0.6,
+    "growth/gdp": 0.5,
+    "growth/gdp_quarterly": null,
+    "growth/hard_activity": 0.0,
+    "growth/sentiment": null,
+    "inflation/cpi": 0.0,
+    "inflation/deflator_quarterly": null,
+    "inflation/ppi": null,
+    "labor/employment": null,
+    "labor/unemployment": 0.4,
+    "labor/wages": null,
+    "credit/credit_depth": 0.4,
+    "credit/rates": 0.25,
+    "credit/spreads": null,
+    "property/housing": 0.667,
+    "property/investment": 0.333,
+    "property/trade": null,
+    "external/currency": 1.0,
+    "external/trade": 0.5
+  },
+  "high_nc_keys": [
+    "CN_YOUTH_UNEMPLOYMENT"
+  ],
+  "top_anomaly_keys": [
+    "CN_LPR_1Y",
+    "CN_YOUTH_UNEMPLOYMENT",
+    "CN_GDP_DEFLATOR_Q",
+    "CN_RE_INVEST_YOY",
+    "CN_CGB_10Y"
+  ],
+  "new_extreme_keys": [
+    "CN_CGB_10Y",
+    "CN_LPR_1Y",
+    "CN_RE_INVEST_YOY",
+    "CN_YOUTH_UNEMPLOYMENT"
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "region": "CN",
-  "as_of_date": "2026-12-07",
-  "generated_at": "2026-12-07T17:47:20Z",
-  "data_generated_at": "2026-12-07T17:47:14.869977+00:00Z",
+  "as_of_date": "2026-12-14",
+  "generated_at": "2026-12-14T23:43:48Z",
+  "data_generated_at": "2026-12-14T23:43:43.092432+00:00Z",
   "composite_score": 38.9,
   "regime": {
     "key": "deteriorating",
@@ -19,7 +19,7 @@
     {
       "key": "inflation",
       "label_bg": "Инфлация и цени",
-      "score": 46.6,
+      "score": 47.0,
       "direction": "mixed"
     },
     {
@@ -31,7 +31,7 @@
     {
       "key": "credit",
       "label_bg": "Монетарна политика и кредит",
-      "score": 40.9,
+      "score": 41.5,
       "direction": "mixed"
     },
     {
@@ -43,7 +43,7 @@
     {
       "key": "external",
       "label_bg": "Външен сектор и курс",
-      "score": 68.5,
+      "score": 66.6,
       "direction": "expanding"
     }
   ],
@@ -75,11 +75,18 @@
       "lens": "property",
       "z_score": -2.069,
       "direction": "down"
+    },
+    {
+      "series_id": "CN_CGB_10Y",
+      "name_bg": "10Y China Government Bond yield",
+      "lens": "credit",
+      "z_score": -2.017,
+      "direction": "down"
     }
   ],
   "counts": {
     "lenses": 6,
-    "anomalies": 4,
+    "anomalies": 5,
     "divergences": 3
   },
   "links": {
