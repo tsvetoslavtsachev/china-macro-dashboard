@@ -1,8 +1,8 @@
 {
   "region": "CN",
-  "last_updated": "2026-12-19T09:38:15.199131+00:00Z",
+  "last_updated": "2026-12-19T09:48:49.920565+00:00Z",
   "years_included": 10,
-  "series_count": 43,
+  "series_count": 47,
   "series": {
     "CN_GDP_GROWTH": {
       "meta": {
@@ -213,6 +213,218 @@
           25.0144267929833,
           24.8415841892631,
           24.7344421687689
+        ]
+      }
+    },
+    "CN_CPI_YOY": {
+      "meta": {
+        "name_bg": "ИПЦ — инфлация (YoY %)",
+        "name_en": "CPI Inflation (annual %)",
+        "lens": "inflation",
+        "lens_all": [
+          "inflation"
+        ],
+        "peer_group": "cpi",
+        "transform": "level",
+        "is_rate": true,
+        "release_schedule": "annually",
+        "narrative_hint": "Близо до нула (0.22% 2024). Дефлационен риск — Japan-style deflation scenario е реален."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 0.0595646916565402,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 24.8,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.97
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          2.00000182191943,
+          1.59313600071435,
+          2.07479039965576,
+          2.89923416358226,
+          2.41942189457782,
+          0.981015135544881,
+          1.9735755573905,
+          0.23483682889305,
+          0.218128938439177,
+          0.0595646916565402
+        ]
+      }
+    },
+    "CN_GDP_DEFLATOR": {
+      "meta": {
+        "name_bg": "БВП дефлатор (YoY %)",
+        "name_en": "GDP Deflator Growth (annual %)",
+        "lens": "inflation",
+        "lens_all": [
+          "inflation"
+        ],
+        "peer_group": "cpi",
+        "transform": "level",
+        "is_rate": true,
+        "release_schedule": "annually",
+        "narrative_hint": "Отрицателен (-0.71% 2024) → номиналният GDP расте по-бавно от реалния. Широка дефлация в икономиката."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": -0.922335231737605,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 25.4,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.97
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          1.47921554988315,
+          4.14604887206478,
+          3.46684316494905,
+          1.31658042563399,
+          0.530673291066535,
+          4.47357358499332,
+          1.93460467594102,
+          -0.506799418033239,
+          -0.764066117397718,
+          -0.922335231737605
+        ]
+      }
+    },
+    "CN_UNEMPLOYMENT": {
+      "meta": {
+        "name_bg": "Безработица — официална (ILO, %)",
+        "name_en": "Unemployment Rate (ILO, %)",
+        "lens": "labor",
+        "lens_all": [
+          "labor"
+        ],
+        "peer_group": "unemployment",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "Официалната 'surveyed urban unemployment rate' (~5%) е широко считана за подценена. Не включва мигрантски работници и неформалния сектор."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 4.615,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 38.1,
+        "regime": "ВЛОШАВАЩ СЕ",
+        "stale": false,
+        "periods_behind": 0.97
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          4.56,
+          4.47,
+          4.31,
+          4.56,
+          5.0,
+          4.55,
+          4.98,
+          4.67,
+          4.59,
+          4.615
+        ]
+      }
+    },
+    "CN_EXPORTS_GDP": {
+      "meta": {
+        "name_bg": "Износ — дял от БВП (%)",
+        "name_en": "Exports of Goods and Services (% of GDP)",
+        "lens": "property",
+        "lens_all": [
+          "property"
+        ],
+        "peer_group": "trade",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "20% от GDP. Export-led growth модел. Тарифните войни с US/EU са директна заплаха за тази компонента."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 21.0711983566927,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 51.7,
+        "regime": "СМЕСЕН",
+        "stale": false,
+        "periods_behind": 0.97
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          19.2036507364961,
+          19.3356301658109,
+          18.7705198029033,
+          18.1398222864269,
+          18.2696013805158,
+          19.4350556514921,
+          20.2277560330414,
+          19.402309164832,
+          20.442828366589,
+          21.0711983566927
         ]
       }
     },
