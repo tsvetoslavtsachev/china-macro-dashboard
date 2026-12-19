@@ -1,8 +1,8 @@
 {
   "region": "CN",
-  "last_updated": "2026-12-19T09:48:49.920565+00:00Z",
+  "last_updated": "2026-12-19T20:41:48.105987+00:00Z",
   "years_included": 10,
-  "series_count": 47,
+  "series_count": 51,
   "series": {
     "CN_GDP_GROWTH": {
       "meta": {
@@ -375,6 +375,165 @@
         ]
       }
     },
+    "CN_YOUTH_UNEMPLOYMENT": {
+      "meta": {
+        "name_bg": "Младежка безработица (16-24 г., %)",
+        "name_en": "Youth Unemployment Rate (15-24, %)",
+        "lens": "labor",
+        "lens_all": [
+          "labor"
+        ],
+        "peer_group": "unemployment",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "Рекорд 21.3% юни 2023. НБС спря публикуването за 6 месеца. Структурен проблем — образователна система произвежда повече дипломирани, отколкото пазарът може да абсорбира."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 15.795,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 0.4,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.97
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          10.574,
+          10.431,
+          9.674,
+          10.681,
+          12.65,
+          12.404,
+          14.673,
+          15.562,
+          15.044,
+          15.795
+        ]
+      }
+    },
+    "CN_LABOR_PARTICIPATION": {
+      "meta": {
+        "name_bg": "Коефициент на участие в работната сила (%)",
+        "name_en": "Labor Force Participation Rate (%)",
+        "lens": "labor",
+        "lens_all": [
+          "labor"
+        ],
+        "peer_group": "unemployment",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "Демографски натиск — стареещо население намалява работната сила. Структурен headwind за растежа."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 64.551,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 16.2,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.97
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          68.88,
+          68.35,
+          67.81,
+          67.38,
+          65.721,
+          67.11,
+          65.8,
+          65.83,
+          64.91,
+          64.551
+        ]
+      }
+    },
+    "CN_CURRENT_ACCOUNT": {
+      "meta": {
+        "name_bg": "Текуща сметка — баланс (% от БВП)",
+        "name_en": "Current Account Balance (% of GDP)",
+        "lens": "external",
+        "lens_all": [
+          "external"
+        ],
+        "peer_group": "trade",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "Рекорден излишък 2.26% GDP (2024). Търговски напрежения с US/EU. Exports boom компенсира слабото вътрешно търсене."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 3.76972243689338,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 77.7,
+        "regime": "ЗДРАВ",
+        "stale": false,
+        "periods_behind": 0.97
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          1.67018709565351,
+          1.50488723669315,
+          0.170563391928727,
+          0.619961080716059,
+          1.49179592498581,
+          1.6339546037037,
+          2.20640460953833,
+          1.40681103517506,
+          2.46818591485776,
+          3.76972243689338
+        ]
+      }
+    },
     "CN_EXPORTS_GDP": {
       "meta": {
         "name_bg": "Износ — дял от БВП (%)",
@@ -425,6 +584,59 @@
           19.402309164832,
           20.442828366589,
           21.0711983566927
+        ]
+      }
+    },
+    "CN_FDI_GDP": {
+      "meta": {
+        "name_bg": "ПЧИ — входящи (% от БВП)",
+        "name_en": "FDI Inflows (% of GDP)",
+        "lens": "property",
+        "lens_all": [
+          "property"
+        ],
+        "peer_group": "investment",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "Срина се до 0.10% GDP (2024) — исторически минимум. Геополитически de-risking от западни компании. Структурна промяна в глобалните вериги на доставки."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 0.410194399848574,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 16.4,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.97
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          1.52539470315394,
+          1.32468971748482,
+          1.66361992284408,
+          1.28549226847992,
+          1.68770756292082,
+          1.8903454142588,
+          1.03841365474349,
+          0.280991103634816,
+          0.227695125306895,
+          0.410194399848574
         ]
       }
     },
