@@ -1,9 +1,115 @@
 {
   "region": "CN",
-  "last_updated": "2026-12-19T08:58:12.168485+00:00Z",
+  "last_updated": "2026-12-19T09:06:56.678047+00:00Z",
   "years_included": 10,
-  "series_count": 39,
+  "series_count": 41,
   "series": {
+    "CN_INDUSTRY_GROWTH": {
+      "meta": {
+        "name_bg": "Индустрия — реален растеж (YoY %)",
+        "name_en": "Industry Value Added Growth (annual %)",
+        "lens": "growth",
+        "lens_all": [
+          "growth"
+        ],
+        "peer_group": "gdp",
+        "transform": "level",
+        "is_rate": true,
+        "release_schedule": "annually",
+        "narrative_hint": "По-малко манипулируема от headline GDP. Включва производство, строителство, добив."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 4.49886734073721,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 26.0,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.97
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          6.03148306014781,
+          5.8682895081831,
+          5.79240682687157,
+          4.55179328471856,
+          2.13483030069257,
+          8.20876799957382,
+          2.30106037562557,
+          4.372358358783,
+          5.04781396370181,
+          4.49886734073721
+        ]
+      }
+    },
+    "CN_MANUFACTURING_GDP": {
+      "meta": {
+        "name_bg": "Производство — дял от БВП (%)",
+        "name_en": "Manufacturing, Value Added (% of GDP)",
+        "lens": "growth",
+        "lens_all": [
+          "growth"
+        ],
+        "peer_group": "gdp",
+        "transform": "level",
+        "is_rate": false,
+        "release_schedule": "annually",
+        "narrative_hint": "Намалява структурно (~25% 2024). Китай се опитва да задържи manufacturing base срещу reshoring натиска."
+      },
+      "latest": {
+        "date": "2025-12-31",
+        "value": 24.7344421687689,
+        "percentile": null,
+        "percentile_window": "пълна история",
+        "z_score": null,
+        "z_raw": null,
+        "score": 23.2,
+        "regime": "РЕЦЕСИОНЕН",
+        "stale": false,
+        "periods_behind": 0.97
+      },
+      "chart": {
+        "dates": [
+          "2016-12-31",
+          "2017-12-31",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-31",
+          "2023-12-31",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "values": [
+          27.5237594259406,
+          27.5998559245649,
+          27.3434188033227,
+          26.2594662949595,
+          25.5809804287911,
+          26.6219325587929,
+          25.9806695043084,
+          25.0144267929833,
+          24.8415841892631,
+          24.7344421687689
+        ]
+      }
+    },
     "CN_CPI_YOY_AK": {
       "meta": {
         "name_bg": "ИПЦ — инфлация (месечен YoY %, NBS)",
