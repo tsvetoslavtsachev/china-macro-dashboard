@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
   "region": "CN",
-  "as_of_date": "2026-12-14",
-  "generated_at": "2026-12-14T23:43:48Z",
-  "data_generated_at": "2026-12-14T23:43:43.092432+00:00Z",
-  "composite_score": 38.9,
+  "as_of_date": "2026-12-21",
+  "generated_at": "2026-12-21T13:58:32Z",
+  "data_generated_at": "2026-12-21T13:58:27.509560+00:00Z",
+  "composite_score": 40.2,
   "regime": {
     "key": "deteriorating",
     "label_bg": "ВЛОШАВАЩ СЕ"
@@ -13,7 +13,7 @@
     {
       "key": "growth",
       "label_bg": "Растеж и активност",
-      "score": 32.2,
+      "score": 32.0,
       "direction": "contracting"
     },
     {
@@ -25,25 +25,25 @@
     {
       "key": "labor",
       "label_bg": "Пазар на труда",
-      "score": 51.6,
+      "score": 56.3,
       "direction": "mixed"
     },
     {
       "key": "credit",
       "label_bg": "Монетарна политика и кредит",
-      "score": 41.5,
+      "score": 43.5,
       "direction": "mixed"
     },
     {
       "key": "property",
       "label_bg": "Имоти и инвестиции",
-      "score": 19.5,
+      "score": 22.2,
       "direction": "contracting"
     },
     {
       "key": "external",
       "label_bg": "Външен сектор и курс",
-      "score": 66.6,
+      "score": 65.9,
       "direction": "expanding"
     }
   ],
@@ -52,7 +52,7 @@
       "series_id": "CN_LPR_1Y",
       "name_bg": "1-годишен Loan Prime Rate (PBoC)",
       "lens": "credit",
-      "z_score": -2.527,
+      "z_score": -2.521,
       "direction": "down"
     },
     {
@@ -73,20 +73,13 @@
       "series_id": "CN_RE_INVEST_YOY",
       "name_bg": "Инвестиции в имоти — натрупани от началото на годината (YoY %)",
       "lens": "property",
-      "z_score": -2.069,
-      "direction": "down"
-    },
-    {
-      "series_id": "CN_CGB_10Y",
-      "name_bg": "10Y China Government Bond yield",
-      "lens": "credit",
-      "z_score": -2.017,
+      "z_score": -2.077,
       "direction": "down"
     }
   ],
   "counts": {
     "lenses": 6,
-    "anomalies": 5,
+    "anomalies": 4,
     "divergences": 3
   },
   "links": {
